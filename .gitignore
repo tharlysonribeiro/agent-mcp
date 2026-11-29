@@ -1,0 +1,5 @@
+.env
+.env.*
+.mcp.json
+.claude/settings.local.json
+.codex/config.toml
